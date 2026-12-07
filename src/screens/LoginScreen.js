@@ -26,7 +26,7 @@ export default function LoginScreen({ navigation }) {
             <Text style={styles.label}>Сургуулийн албан ёсны имэйл</Text>
             <TextInput
               style={styles.input}
-              placeholder="овог.нэр@ufe.edu.mn"
+              placeholder="оюутны код@ufe.edu.mn"
               placeholderTextColor={colors.textSoft}
               autoCapitalize="none"
               keyboardType="email-address"

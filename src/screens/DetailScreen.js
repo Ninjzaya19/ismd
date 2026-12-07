@@ -16,7 +16,7 @@ export default function DetailScreen({ navigation }) {
 
       <ScrollView style={styles.body} contentContainerStyle={{ padding: 20 }}>
         <Text style={styles.eyebrow}>ЯАРАЛТАЙ · Бүртгэлийн алба · 12.07</Text>
-        <Text style={styles.title}>Хаврын улирлын хичээлийн бүртгэл 2 өдрийн дараа хаагдана</Text>
+        <Text style={styles.title}>Хаврын улирлын хичээл сонголт 2 өдрийн дараа хаагдана</Text>
         <Text style={styles.paragraph}>
           Бүртгэлээ 2026.12.09, 18:00 цагаас өмнө баталгаажуулна уу. Хугацаа өнгөрсний дараа хичээл нэмэх
           боломжгүй.
