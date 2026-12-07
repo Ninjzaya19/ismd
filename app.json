@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Цагтаа",
-    "slug": "cagtaa",
+    "slug": "tsagtaa",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -14,14 +14,14 @@
     "assetBundlePatterns": ["**/*"],
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "mn.edu.ufe.cagtaa"
+      "bundleIdentifier": "mn.edu.ufe.tsagtaa"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#F5F5F2"
       },
-      "package": "mn.edu.ufe.cagtaa"
+      "package": "mn.edu.ufe.tsagtaa"
     },
     "web": {
       "favicon": "./assets/favicon.png"
